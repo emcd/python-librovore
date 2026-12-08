@@ -31,6 +31,8 @@
     "librovore": {
       "type": "local",
       "command": [
+        "mcp-revolver",
+        "--",
         "hatch",
         "run",
         "librovore",

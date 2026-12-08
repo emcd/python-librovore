@@ -11,8 +11,10 @@
       "args": [ "-y", "@upstash/context7-mcp" ]
     },
     "librovore": {
-      "command": "hatch",
+      "command": "mcp-revolver",
       "args": [
+        "--",
+        "hatch",
         "run",
         "librovore",
         "--inscription.target-file",
